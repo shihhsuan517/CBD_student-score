@@ -134,6 +134,9 @@ svg text{font:13px system-ui,sans-serif;fill:#617785}svg text.pt{fill:#216e64;fo
  .data-stats{grid-template-columns:1fr 1fr}.lv-grid{grid-template-columns:1fr}.toolbar label{width:100%}
  .cards{grid-template-columns:1fr}
 }
+.credit{position:fixed;right:10px;bottom:8px;z-index:10;font-size:11px;color:#8a97a3;pointer-events:none;letter-spacing:.02em;background:rgba(244,246,248,.92);padding:1px 7px;border-radius:5px}
+@media(max-width:900px){.credit{position:static;display:block;background:none;text-align:right;padding:0 16px 14px}body[data-view=assess] main{padding-bottom:12px}body[data-view=assess] .credit{padding-bottom:100px}}
+@media print{.credit{display:none}}
 </style>
 </head>
 <body data-view="assess">
@@ -348,6 +351,7 @@ svg text{font:13px system-ui,sans-serif;fill:#617785}svg text.pt{fill:#216e64;fo
 <dialog id="pwDialog"><form method="dialog" id="pwForm"><h2>輸入老師密碼</h2><p class="note">評核結果要寫入 Google 母檔，需要老師密碼。密碼只保存在這台裝置；共用電腦用完請到「資料管理」按「登出此裝置」。</p><input id="pwInput" type="password" autocomplete="current-password" placeholder="老師密碼" style="margin:12px 0 6px"><p id="pwMsg" class="note" style="color:#9b3d2e;min-height:1.4em" role="alert"></p><div class="dialog-actions"><button id="pwOk" type="submit" class="primary" value="ok">確認</button><button id="pwCancel" type="button">稍後再說</button></div></form></dialog>
 <dialog id="askDialog"><h2 id="askTitle"></h2><p id="askText"></p><div class="dialog-actions" id="askButtons"></div></dialog>
 <dialog id="detailDialog"><div class="dlg-head"><h2 id="detailTitle"></h2><button id="detailClose" type="button">關閉</button></div><div id="detailBody"></div></dialog>
+<div class="credit">臨床藥師 鄭湜玄建立</div>
 <div id="toast" role="status"></div>
 
 <script>
